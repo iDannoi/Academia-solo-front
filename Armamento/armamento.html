@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Pagina1</title>
+    <header>
+        <img src="img/Arm-banner.jpg" alt="Militares con armmaneto" width="100%" height="500px">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-sm" style="background-color: #3B5249;">
+        <div class="container-fluid">
+        <a class="navbar-brand" href="#!">
+            <img src="img/logo.jpeg" alt="Avatar Logo" style="width:40px;" class="rounded-pill">
+            <strong>S.G.A.D</strong>
+        </a>
+        <button class="navbar-toggler" type="button" 
+            data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" 
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto">
+            <li class="nav-item active"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="armamento.html">Control de armamento</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Gestion de personal</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Estado de alerta</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Reporte operativos</a></li>
+            <li class="nav-item"><a class="nav-link" href="">Logistica</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+</header>
+</head>
+<body>
+    <div class="container" style="padding-top: 80px;">
+    <div class="container" style="background-color:#ACBAC4 ; border-radius: 10px; padding: 30px;">
+        <h1 style="text-align: center;">Bases militares integradas</h1>
+    </div>
+    <div class="row">
+        <div class="col-sm-6" style="padding-top: 20px;">
+            <img src="img/arm-base.jpeg" alt="Base aerea" width="100%" >
+            <p>
+                Ley Federal de Armas de Fuego y Explosivos (1972):  Regula la posesión, portación, fabricación y comercio de armas en todo el país.
+                Art. 1: Aplicación en toda la República.
+                Art. 2: La Secretaría de la Defensa Nacional es la autoridad encargada de supervisar y autorizar.
+            </p>
+        </div>
+        <div class="col-sm-6" style="padding-top: 20px;">
+            <img src="img/Arm-base2.jpg" alt="Base aerea" width="100%">
+            <p>
+                Reglamento de la Ley Federal de Armas de Fuego y Explosivos:   Detalla procedimientos de registro, permisos y control de inventarios
+                Dirección General del Registro Federal de Armas de Fuego y Control de Explosivos (SEDENA):   Encargada de emitir licencias, permisos
+                y supervisar el uso de armas y municiones.
+            </p>
+        </div>
+    </div>
+    </div>
+    <div class="container mt-4">
+        <div class="row text-center">
+            <div class="col-md-3">
+                <div class="card border">
+                    <div class="card-body">
+                        <h5 class="card-title">Armas Disponibles</h5>
+                        <h2 class="text">320</h2>
+                        <p>Unidades operativas</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border">
+                    <div class="card-body">
+                        <h5 class="card-title">En Operación</h5>
+                        <h2 class="text">95</h2>
+                        <p>Asignadas a unidades</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border">
+                    <div class="card-body">
+                        <h5 class="card-title">En Mantenimiento</h5>
+                        <h2 class="text">18</h2>
+                        <p>Revisión técnica</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card border">
+                    <div class="card-body">
+                        <h5 class="card-title">Municiones</h5>
+                        <h2 class="text">12,500</h2>
+                        <p>Cartuchos disponibles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <h5 class="mt-5">Bitácora de Movimientos Recientes</h5>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Activo</th>
+            <th>Operador</th>
+            <th>Acción</th>
+            <th>Estado</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>FX-05 Xiuhcoatl</td>
+            <td>Cpt. R. Martínez</td>
+            <td>Salida de Inventario</td>
+            <td><span class="badge bg-success">Completado</span></td>
+        </tr>
+
+        <tr>
+            <td>Vehículo Blindado Ocelot</td>
+            <td>Sgt. A. López</td>
+            <td>Mantenimiento Preventivo</td>
+            <td><span class="badge bg-warning text-dark">En proceso</span></td>
+        </tr>
+    </tbody>
+</table>
+    <style>
+        /* Cards */
+
+        .card {
+        /* Añade sombras para crear el efecto de "tarjeta" */
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+        transition: 0.3s;
+        }
+
+        /* (hover) */
+        .card:hover {
+        box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+        }
+
+        /* relleno (padding) dentro del contenedor de la tarjeta */
+        .container {
+        padding: 2px 16px;
+        }
+
+    </style>
+    </div>
+
+    <div class="container" style="padding-top: 80px;">
+    <div class="container" style="background-color:#ACBAC4 ; border-radius: 10px; padding: 20px;">
+        <h1 style="text-align: center;">Armamento disponible</h1>
+    </div>
+    <div class="container my-4 text-center">
+    <!-- Botones de filtro -->
+    <div class="btn-group" role="group" aria-label="Filtros de conciertos">
+        <button type="button" class="btn btn-outline-dark active" onclick="filterEvents('all')">Todos</button>
+        <button type="button" class="btn btn-outline-dark" onclick="filterEvents('armas')">Armas</button>
+        <button type="button" class="btn btn-outline-dark" onclick="filterEvents('municion')">Municion</button>
+        <button type="button" class="btn btn-outline-dark" onclick="filterEvents('vehiculos')">Vehiculos</button>
+    </div>
+    </div>
+    <div class="container event armas" alt="armas">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-arma1.png" alt="Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">.22 LR</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Rifle .22 LR <br>
+            <strong>Cantidad disponible:</strong> 120 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Almacén Central <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Departamento de Logística
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal 1 -->
+    <div class="modal fade" id="infoModal" tabindex="-1" role="dialog" aria-labelledby="infoModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Detalles del .22 LR</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El .22 Long Rifle es un cartucho de fuego anular muy popular en tiro deportivo y caza menor. 
+            Su bajo retroceso y costo accesible lo convierten en una opción ideal para entrenamiento 
+            y competencias de precisión. Aunque su potencia es limitada, su versatilidad lo ha mantenido 
+            vigente por más de un siglo.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!--Seccion 2-->
+    <div class="container event armas" alt="armas" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-arma2.jpg" alt="Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">FX-05 Xiuhcóatl</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Fusil de asalto 5.56 mm <br>
+            <strong>Cantidad disponible:</strong> 85 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Almacén Central <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Departamento de Logística
+            </p>
+            <!-- Botón que abre el modal -->
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal1">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="infoModal1" tabindex="-1" role="dialog" aria-labelledby="infoModal1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">FX-05 Xiuhcóatl</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El FX-05 Xiuhcóatl es el fusil de asalto estándar del Ejército Mexicano, diseñado y fabricado en México desde 2005.
+            Se caracteriza por su calibre 5.56 mm, cadencia de 720 disparos por minuto y alcance efectivo de hasta 800 metros,
+            siendo un símbolo de autosuficiencia tecnológica nacional
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!--Seccion 3-->
+    <div class="container event armas" alt="armas" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-arma3.jpg" alt="Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Asalto G36</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Fusil de asalto G36 <br>
+            <strong>Calibre:</strong> 5.56 × 45 mm NATO <br>
+            <strong>Cantidad disponible:</strong> 60 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Almacén Central <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Departamento de Logística <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal2">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="infoModal2" tabindex="-1" role="dialog" aria-labelledby="infoModal2" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Asalto G36</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El G36 es un fusil de asalto alemán desarrollado por Heckler & Koch, ampliamente usado por militares Mexicanos.
+            Se caracteriza por su calibre 5.56×45 mm NATO, cadencia de 750 disparos por minuto y gran fiabilidad en condiciones extremas.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!--Seccion 4-->
+    <div class="container event armas" alt="armas" style="padding-top: 20px; padding-bottom: 30px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-arm4.jpg" alt="Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Artillería de Campaña M777</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Obús remolcado M777 <br>
+            <strong>Calibre:</strong> 155 mm <br>
+            <strong>Cantidad disponible:</strong> 24 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Regimientos de Artillería de Campaña <br>
+            <strong>Última actualización:</strong> 11/03/2026 - 10:00 hrs <br>
+            <strong>Responsable:</strong> Logistica<br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal2">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div class="modal fade" id="infoModal2" tabindex="-1" role="dialog" aria-labelledby="infoModal2" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Asalto G36</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El G36 es un fusil de asalto alemán desarrollado por Heckler & Koch, ampliamente usado por militares Mexicanos.
+            Se caracteriza por su calibre 5.56×45 mm NATO, cadencia de 750 disparos por minuto y gran fiabilidad en condiciones extremas.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!--Seccion 1-->
+    <div class="container event municion" alt="municion" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-balas1.webp" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Cartucho 5.56 × 45 mm</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Munición 5.56 × 45 mm NATO <br>
+            <strong>Cantidad disponible:</strong> 5,000 cartuchos <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Almacén de Municiones Central <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Departamento de Logística <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal21">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="infoModal21" tabindex="-1" role="dialog" aria-labelledby="infoModal21" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Cartucho 5.56 × 45 mm</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El 5.56 mm fue adoptado por la OTAN en los años 80 como reemplazo del 7.62 mm, buscando un cartucho más ligero
+            que permitiera a los soldados transportar mayor cantidad de munición sin perder efectividad. Su alta velocidad
+            inicial y bajo retroceso lo convierten en un proyectil ideal para fusiles automáticos, ya que facilita el control
+            en ráfagas y mantiene buena precisión a distancias medias.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de municion pirrin -->
+    <!--Seccion 2-->
+    <div class="container event municion" alt="municion" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-bala2.jpeg" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Bala 155 mm </h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Munición de artillería 155 mm <br>
+            <strong>Cantidad disponible:</strong> 1,200 proyectiles <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Regimientos de Artillería de Campaña <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Secretaría de la Defensa Nacional (SEDENA) <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal22">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de municion pirrin -->
+    <!-- Modal 2 -->
+    <div class="modal fade" id="infoModal22" tabindex="-1" role="dialog" aria-labelledby="infoModal22" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel"> Bala 155 mm</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El 155 mm es el calibre estándar de la artillería pesada moderna. Se utiliza en obuses remolcados y autopropulsados,
+            como el M777, para proporcionar apoyo de fuego a larga distancia. Su potencia permite neutralizar posiciones fortificadas,
+            vehículos blindados y concentraciones de tropas. Gracias a su alcance de hasta 40 km con proyectiles asistidos, es
+            considerado un recurso estratégico en operaciones militares.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Seccion de municion pirrin -->
+    <!--Seccion 3-->
+    <div class="container event municion" alt="municion" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-bala3.jpg" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">.22 LR mm </h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Munición .22 Long Rifle (LR) <br>
+            <strong>Cantidad disponible:</strong> 3,500 cartuchos <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Almacén de Municiones Central <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Departamento de Logística <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal23">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de municion pirrin -->
+    <!-- Modal 3 -->
+    <div class="modal fade" id="infoModal23" tabindex="-1" role="dialog" aria-labelledby="infoModal23" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Cartucho .22 LR mm</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El .22 LR es uno de los cartuchos más utilizados en el mundo por su bajo costo, facilidad de adquisición y retroceso mínimo.
+            Es ideal para entrenamiento de tiradores principiantes, competencias de precisión y caza menor. Aunque su potencia es
+            limitada frente a calibres militares, su versatilidad lo ha mantenido vigente por más de un siglo
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de municion pirrin -->
+    <!--Seccion 4-->
+    <div class="container event municion" alt="municion" style="padding-top: 20px; padding-bottom: 30px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-bala4.jpg" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Cartucho 7.62 mm </h5>
+            <p class="card-text">
+            <strong>Cantidad disponible:</strong> 2,500 cartuchos <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Almacén de Municiones Central <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Departamento de Logística <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal23">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de municion pirrin -->
+    <!-- Modal 4 -->
+    <div class="modal fade" id="infoModal23" tabindex="-1" role="dialog" aria-labelledby="infoModal23" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Cartucho 7.62 mm</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El 7.62 mm es un calibre de munición ampliamente utilizado en fusiles de batalla, ametralladoras y rifles de francotirador.
+            Se caracteriza por su mayor potencia y alcance en comparación con el 5.56 mm, lo que lo hace ideal para penetrar blindajes
+            ligeros y mantener efectividad a largas distancias.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!--Seccion 1-->
+    <div class="container event vehiculos" alt="municion" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-vehiculo1.jpg" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">LAV‑25 </h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Vehículo Blindado LAV‑25 <br>
+            <strong>Cantidad disponible:</strong> 35 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Regimientos de Infantería Mecanizada <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Secretaría de la Defensa Nacional (SEDENA) <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal31">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="infoModal31" tabindex="-1" role="dialog" aria-labelledby="infoModal31" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">LAV‑25</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            LAV‑25 (Light Armored Vehicle 25) es un vehículo blindado de reconocimiento y combate, desarrollado por General Dynamics
+            y utilizado por varios ejércitos, incluido el mexicano en ciertas unidades de infantería mecanizada. Se caracteriza
+            por su movilidad, blindaje ligero y cañón automático de 25 mm que le da gran poder de fuego en misiones de apoyo.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!--Seccion 2-->
+    <div class="container event vehiculos" alt="municion" style="padding-top: 20px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-vehiculo2.jpg" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Helicóptero MI-17</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Helicóptero MI‑17 <br>
+            <strong>Cantidad disponible:</strong> 40 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Bases aéreas principales <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Fuerza Aérea Mexicana <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal32">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!-- Modal 2 -->
+    <div class="modal fade" id="infoModal32" tabindex="-1" role="dialog" aria-labelledby="infoModal32" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Helicóptero MI-17</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El MI‑17 es un helicóptero de transporte multipropósito de origen ruso, ampliamente utilizado por el Ejército Mexicano
+            y la Fuerza Aérea Mexicana. Se ha convertido en una pieza clave para operaciones de combate, transporte de tropas, apoyo
+            logístico y misiones humanitarias gracias a su resistencia y capacidad de carga.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!--Seccion 3-->
+    <div class="container event vehiculos" alt="municion" style="padding-top: 20px; padding-bottom: 30px;">
+    <div class="row">
+        <div class="col-sm-4">
+        <img src="img/Arm-vehiculo3.jpg" alt=" balas de Arma de militar" style="width: 100%;">
+        </div>
+        <div class="card col-sm-8">
+        <div class="card-body">
+            <h5 class="card-title">Ocelot</h5>
+            <p class="card-text">
+            <strong>Tipo:</strong> Vehículo Blindado Ocelot <br>
+            <strong>Cantidad disponible:</strong> 20 unidades <br>
+            <strong>Estado:</strong> Operativo <br>
+            <strong>Ubicación:</strong> Regimientos de Infantería Motorizada <br>
+            <strong>Última actualización:</strong> 15/03/2026 - 14:00 hrs <br>
+            <strong>Responsable:</strong> Secretaría de la Defensa Nacional (SEDENA) <br>
+            <strong>Armamento principal:</strong> Ametralladora calibre 7.62 mm <br>
+            </p>
+            <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#infoModal33">
+            Ver detalles
+            </button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Seccion de vehiculos pirrin -->
+    <!-- Modal 3 -->
+    <div class="modal fade" id="infoModal33" tabindex="-1" role="dialog" aria-labelledby="infoModal33" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="infoModalLabel">Ocelot</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            El Ocelot es un vehículo blindado ligero desarrollado en México, pensado para transporte de tropas
+            y operaciones de reconocimiento. Se distingue por su diseño nacional, adaptado a las necesidades del Ejército
+            Mexicano, con buena movilidad y protección contra armas ligeras.
+        </div>
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+        </div>
+        </div>
+    </div>
+    </div>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<!-- Popper.js -->
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script>
+function filterEvents(category) {
+
+
+    let events = document.querySelectorAll(".event");
+
+    events.forEach(function(event){
+
+        if(category === "all"){
+            event.style.display = "block";
+        }
+        else if(event.classList.contains(category)){
+            event.style.display = "block";
+        }
+        else{
+            event.style.display = "none";
+        }
+
+    });
+
+}
+</script>
+</body>
+
+    <footer class="bg-white text-dark mt-auto p-4 border-top">
+    <div class="container">
+        <div class="row">
+        <!-- Información institucional -->
+        <div class="col-md-4 mb-3">
+            <h5 class="fw-bold">S.C.A.D</h5>
+            <p class="small">
+            Sistema de Gestión de Activos Militares.<br>
+            Plataforma dedicada a la gestion de armamento y despliegue
+            </p>
+        </div>
+
+        <!-- Enlaces de navegación -->
+        <div class="col-md-4 mb-3">
+            <h5 class="fw-bold">Navegación</h5>
+            <ul class="list-unstyled">
+            <li><a href="index.html" class="text-dark text-decoration-none">Inicio</a></li>
+            <li><a href="musica.html" class="text-dark text-decoration-none">Acerca de</a></li>
+            <li><a href="soporte.html" class="text-dark text-decoration-none">Soporte técnico</a></li>
+            <li><a href="manual.html" class="text-dark text-decoration-none">Manual de usuario</a></li>
+            </ul>
+        </div>
+
+        <!-- Aviso de seguridad -->
+        <div class="col-md-4 mb-3">
+            <h5 class="fw-bold">Aviso de seguridad</h5>
+            <p class="small">
+            Sistema de uso exclusivo para personal autorizado.<br>
+            Todas las actividades dentro de esta plataforma son monitoreadas y registradas para fines de seguridad.
+            </p>
+        </div>
+        </div>
+
+        <!-- Línea inferior -->
+        <div class="text-center mt-3 border-top pt-2">
+        <p class="mb-0 small">&copy; 2026 S.C.A.D. Todos los derechos reservados.</p>
+        </div>
+    </div>
+    </footer>
+
+</html>
+
